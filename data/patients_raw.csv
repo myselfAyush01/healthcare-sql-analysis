@@ -1,0 +1,22 @@
+patient_id,first_name,last_name,dob,gender,blood_type,phone,city,state,admission_date,discharge_date,diagnosis,department,doctor,bill_amount,insurance_covered,satisfaction_score
+1001,John,Smith,1985-03-12,Male,A+,9876543210,Mumbai,MH,2024-01-05,2024-01-10,Hypertension,Cardiology,Dr. Patel,45000,36000,4
+1002,Priya,Sharma,1990-07-22,Female,B+,9123456780,Delhi,DL,2024-01-08,2024-01-12,Diabetes Type 2,Endocrinology,Dr. Mehta,32000,25600,5
+1003,Ravi,Kumar,1978-11-30,male,O-,9988776655,Bengaluru,KA,2024-01-09,,Appendicitis,Surgery,Dr. Rao,78000,62400,3
+1004,Anita,Desai,1995-02-14,Female,AB+,NULL,Hyderabad,TS,2024-01-11,2024-01-15,Migraine,Neurology,Dr. Khan,18000,14400,4
+1005,NULL,Gupta,1965-08-05,Male,A+,9012345678,Chennai,TN,2024-01-12,2024-01-18,Pneumonia,Pulmonology,Dr. Nair,55000,44000,2
+1006,Sunita,NULL,1982-05-19,Female,B-,8765432109,Pune,MH,2024-01-14,2024-01-16,UTI,Urology,Dr. Singh,12000,9600,5
+1007,Arjun,Verma,1970-12-01,M,O+,9345678901,Kolkata,WB,2024-01-15,2024-01-22,Coronary Artery Disease,Cardiology,Dr. Patel,125000,100000,3
+1008,Meena,Joshi,1988-04-25,Female,A-,9456789012,Jaipur,RJ,2024-01-16,2024-01-17,Gastroenteritis,Gastroenterology,Dr. Shah,8500,6800,4
+1009,Vikram,Bose,1993-09-10,Male,B+,NULL,Lucknow,UP,2024-01-18,2024-01-25,Typhoid,Infectious Disease,Dr. Mishra,42000,33600,1
+1010,Kavya,Reddy,2001-06-30,Female,O+,9567890123,Ahmedabad,GJ,2024-01-19,2024-01-21,Asthma,Pulmonology,Dr. Nair,27000,21600,5
+1001,John,Smith,1985-03-12,Male,A+,9876543210,Mumbai,MH,2024-01-05,2024-01-10,Hypertension,Cardiology,Dr. Patel,45000,36000,4
+1011,Deepak,Malhotra,1975-01-17,Male,AB-,9678901234,Nagpur,MH,2024-01-20,2024-01-28,Tuberculosis,Pulmonology,Dr. Nair,68000,54400,3
+1012,Isha,Pillai,1999-08-08,Female,A+,9789012345,Kochi,KL,2024-01-22,2024-01-23,Dengue,Infectious Disease,Dr. Mishra,35000,28000,4
+1013,Rohit,Tiwari,1987-03-03,Male,B+,9890123456,Bhopal,MP,2024-01-23,2024-01-30,Kidney Stones,Urology,Dr. Singh,92000,73600,2
+1014,Pooja,Agarwal,1992-11-11,female,O-,9901234567,Indore,MP,2024-01-25,2024-01-26,Anemia,Hematology,Dr. Roy,15000,12000,5
+1015,Sanjay,Chopra,1960-07-07,Male,A+,NULL,Varanasi,UP,2024-01-26,,Diabetes Type 2,Endocrinology,Dr. Mehta,-5000,,
+1016,Lakshmi,Iyer,1983-09-21,Female,B+,8123456789,Coimbatore,TN,2024-01-28,2024-02-02,Hypertension,Cardiology,Dr. Patel,49000,39200,3
+1017,Nitin,Jain,1996-12-15,Male,O+,8234567890,Surat,GJ,2024-01-29,2024-01-31,Fracture,Orthopedics,Dr. Gupta,38000,30400,4
+1018,Rekha,Nambiar,1971-04-04,Female,AB+,8345678901,Mysuru,KA,2024-01-30,2024-02-05,Arthritis,Orthopedics,Dr. Gupta,22000,17600,3
+1019,Aditya,Sen,2000-02-29,Male,A-,8456789012,Patna,BR,2024-01-31,2024-02-03,Appendicitis,Surgery,Dr. Rao,81000,64800,4
+1020,Nisha,Kapoor,1978-06-16,Female,B-,8567890123,Ranchi,JH,2024-02-01,2024-02-08,Hepatitis B,Gastroenterology,Dr. Shah,56000,44800,2
